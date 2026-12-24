@@ -1,0 +1,42 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Uploads
+uploads/
+backend/uploads/
+
+# Java / Maven / Spring Boot
+target/
+backend/target/
+!.mvn/wrapper/maven-wrapper.jar
+*.log
+logs/
+
+# Node / Vite / React
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+dist-ssr/
+coverage/
+.vite/
+*.local
+
+# IDEs & OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Ignore a specific file
+my-notes.txt
+
+# Ignore an entire folder
+screenshots/
+
+# Ignore all files of a type
+*.bak
+*.tmp
